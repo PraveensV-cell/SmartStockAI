@@ -1,0 +1,110 @@
+@import "tailwindcss";
+
+:root{
+  --bg:#070B14;
+  --surface:#101827;
+  --surface-2:#162033;
+  --border:#243146;
+
+  --blue:#2196F3;
+  --green:#22C55E;
+  --red:#EF4444;
+
+  --text:#F8FAFC;
+  --muted:#94A3B8;
+}
+
+body{
+  margin:0;
+  background:var(--bg);
+  color:var(--text);
+  font-family:'Inter',sans-serif;
+}
+
+*{
+  box-sizing:border-box;
+}
+
+@keyframes tickerScroll {
+
+  from {
+
+    transform: translateX(0);
+
+  }
+
+  to {
+
+    transform: translateX(-50%);
+
+  }
+
+}
+
+.ticker {
+
+  width: max-content;
+
+  animation: tickerScroll 25s linear infinite;
+
+}
+
+.ticker:hover {
+
+  animation-play-state: paused;
+
+}
+
+/* Premium Dashboard Cards */
+
+.dashboard-card {
+
+  background: rgba(17, 24, 39, 0.88);
+
+  backdrop-filter: blur(16px);
+
+  border: 1px solid rgba(51, 65, 85, 0.9);
+
+  border-radius: 20px;
+
+  transition: all .3s ease;
+
+}
+
+.dashboard-card:hover {
+
+  transform: translateY(-4px);
+
+  border-color: #3B82F6;
+
+  box-shadow:
+      0 0 20px rgba(59,130,246,.15),
+      0 10px 30px rgba(0,0,0,.35);
+
+}
+
+::-webkit-scrollbar {
+
+  width: 8px;
+
+}
+
+::-webkit-scrollbar-track {
+
+  background: #111827;
+
+}
+
+::-webkit-scrollbar-thumb {
+
+  background: #334155;
+
+  border-radius: 20px;
+
+}
+
+::-webkit-scrollbar-thumb:hover {
+
+  background: #3B82F6;
+
+}
